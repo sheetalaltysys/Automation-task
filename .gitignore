@@ -1,0 +1,17 @@
+Create a file called .gitignore to ignore unnecessary Eclipse and system files. Example .gitignore:
+
+# Eclipse workspace files
+.metadata/
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Build files
+bin/
+target/
+
+# Gradle or Maven
+.gradle/
+build/
